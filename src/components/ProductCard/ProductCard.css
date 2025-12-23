@@ -1,0 +1,31 @@
+.product-card {
+  background: #fff;
+  padding: 10px;
+}
+
+.image-wrapper {
+  height: 260px;
+  background: #f4f4f4;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.image-wrapper img {
+  max-width: 90%;
+  max-height: 90%;
+}
+
+.product-info {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+.product-info h4 {
+  font-size: 14px;
+}
+
+.wishlist {
+  font-size: 20px;
+}

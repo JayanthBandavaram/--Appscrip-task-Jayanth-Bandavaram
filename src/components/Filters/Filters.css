@@ -1,0 +1,46 @@
+.filters {
+  width: 260px;
+  border-right: 1px solid #eee;
+}
+
+.checkbox {
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+
+@media (max-width: 768px) {
+  .checkbox {
+    display: none;
+  }
+}
+
+
+.filter-section {
+  border-bottom: 1px solid #eee;
+  padding: 14px 0;
+}
+
+.filter-options button {
+  display: block;
+  border: none;
+  background: none;
+  padding: 6px 0;
+  cursor: pointer;
+}
+
+
+@media (max-width: 768px) {
+  .filters {
+    width: 100%;
+    border-right: none;
+    border-bottom: 1px solid #eee;
+  }
+}
+
+
+@media (max-width: 1024px) and (min-width: 769px) {
+  .filters {
+    width: 200px;
+  }
+}
